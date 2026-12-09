@@ -10,7 +10,7 @@ description: |
   • Developer KOL partnerships (who to DM, what to offer)
   • Community flywheel: contributor → advocate → ambassador pipeline
 
-  Built from: AFFiNE 0 → 60K stars in 24 months. Client Project A 0 → 10K stars in 8 months.
+  Built from: AFFiNE 0 → 33K stars in 18 months (80K+ today). Client Project A 0 → 10K stars in 8 months.
 
   Triggers: "open source launch" | "GitHub stars" | "OSS marketing" | "developer community" | "Reddit marketing" | "community distribution" | "开源发布" | "GitHub Star"
 ---
@@ -24,7 +24,7 @@ clawhub install gingiris-opensource
 **What you get after installing:**
 - GitHub Trending velocity strategy — coordinate 72h star bursts
 - Show HN + Reddit community seeding playbooks without spam flags
-- Contributor → advocate → ambassador pipeline from AFFiNE 0→60K stars
+- Contributor → advocate → ambassador pipeline from AFFiNE 0→33K stars
 
 ---
 
@@ -119,4 +119,4 @@ clawhub install gingiris-opensource
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium (templates + case studies): [Get on Gumroad](https://gingiris.gumroad.com/l/vhmkew)
 - 📦 Full Bundle ($249): [All 5 Playbooks](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
