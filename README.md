@@ -26,13 +26,21 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/open-source-marketing/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-opensource"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource` · Free tool: [GitHub star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-opensource) · [Skill page](https://tools.gingiris.com/skills/open-source-marketing/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-opensource) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # ⭐ Gingiris Open Source Launch Marketing Playbook
 
-> **The complete OSS go-to-market playbook — from 0 to 10k GitHub stars, HackerNews front page, and sustained developer community growth.** Built by Iris (生姜iris), Forbes Asia 30 Under 30, who grew AFFiNE from 0 to 60,000 GitHub stars in 24 months.
+> **The complete OSS go-to-market playbook — from 0 to 10k GitHub stars, HackerNews front page, and sustained developer community growth.** Built by Iris (生姜iris), Forbes Asia 30 Under 30, who grew AFFiNE from 0 to 33K GitHub stars in 18 months (80K+ today).
 
 **[English](#english) | [中文](#中文版) | [日本語](#日本語) | [한국어](#한국어)**
 
-> 📌 **Snapshot mirror** — the maintained copy of this playbook lives at **[gingiris-skills/skills/gingiris-opensource](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-opensource)**; open issues and PRs against the monorepo, not here. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Snapshot mirror** — the maintained copy of this playbook lives at **[gingiris-skills/skills/gingiris-opensource](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-opensource)**; open issues and PRs against the monorepo, not here. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -50,13 +58,13 @@ clawhub install gingiris-opensource
 
 The **Gingiris Open Source Launch Marketing Playbook** is a comprehensive guide for developer tool founders and OSS maintainers who want systematic, repeatable growth — not random spikes. It covers the full distribution stack: GitHub README optimization, HackerNews Show HN strategy, Reddit community seeding, KOL outreach for developers, Discord/Slack community building, and long-tail SEO for open source projects.
 
-Unlike "post on HN and pray" advice, this playbook provides **specific timing, templates, and decision trees** drawn from growing AFFiNE (60k+ stars, 28 GitHub Trending appearances in 5 months) and consulting 150+ AI/dev tool startups.
+Unlike "post on HN and pray" advice, this playbook provides **specific timing, templates, and decision trees** drawn from growing AFFiNE (0→33K stars, 28 GitHub Trending appearances in 5 months) and consulting 150+ AI/dev tool startups.
 
 ### Key Results (Verified)
 
 | Metric | Result |
 |:---|:---|
-| AFFiNE GitHub stars | 60,000+ in 24 months |
+| AFFiNE GitHub stars | 0 → 33K in 18 months (80K+ today) |
 | Time to 10k stars | 43 days from public launch |
 | GitHub Trending appearances | 28 times (Aug–Dec 2022) |
 | OSS projects consulted | 150+ |
@@ -122,13 +130,13 @@ A: The OSS-specific tactics are tuned for developer tools. For consumer-facing a
 
 **Gingiris 开源项目发布整合营销手册** — 从 0 到 10k GitHub Star、登上 HackerNews 首页、建立持续开发者社区的完整 GTM 指南。
 
-来自 AFFiNE 从 0 增长到 60,000 Star（24 个月）的实战经验，以及 150+ AI/开发工具创业公司咨询总结。
+来自 AFFiNE 任内 18 个月从 0 增长到 33K Star（现已 8 万+）的实战经验，以及 150+ AI/开发工具创业公司咨询总结。
 
 ### 核心数据
 
 | 指标 | 成果 |
 |:---|:---|
-| AFFiNE GitHub Star | 60,000+（24 个月） |
+| AFFiNE GitHub Star | 任内 18 个月 0→33K（现已 8 万+） |
 | 10k Star 用时 | 43 天 |
 | GitHub Trending 上榜 | 28 次（2022 年 8-12 月） |
 
@@ -151,7 +159,7 @@ A: The OSS-specific tactics are tuned for developer tools. For consumer-facing a
 
 **Gingiris オープンソースローンチマーケティングガイド** — GitHub 0→10k スター、HackerNEWSフロントページ、継続的な開発者コミュニティ成長の完全GTMガイド。
 
-AFFiNE 60k stars成長実績と150+スタートアップコンサルティングより構築。
+AFFiNE 0→33K stars成長実績と150+スタートアップコンサルティングより構築。
 
 ---
 
@@ -161,18 +169,18 @@ AFFiNE 60k stars成長実績と150+スタートアップコンサルティング
 
 **Gingiris 오픈소스 런칭 마케팅 플레이북** — GitHub 0→10k 스타, HackerNews 프런트페이지, 지속적인 개발자 커뮤니티 성장을 위한 완전한 GTM 가이드.
 
-AFFiNE 60k 스타 성장 경험과 150+ 스타트업 컨설팅으로 구축됨.
+AFFiNE 0→33K 스타 성장 경험과 150+ 스타트업 컨설팅으로 구축됨.
 
 ---
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 60k+ GitHub stars). Forbes Asia 30 Under 30. Led open source growth from 0 to 60k stars across 100+ countries, with organic developer acquisition as the primary channel.
+**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 0→33K GitHub stars during Iris's tenure). Forbes Asia 30 Under 30. Led open source growth from 0 to 33K stars across 100+ countries, with organic developer acquisition as the primary channel.
 
-- Website: [gingiris.tools](https://gingiris.tools)
+- Website: [tools.gingiris.com](https://tools.gingiris.com)
 - Twitter/X: [@WeiYipei](https://x.com/WeiYipei)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools/)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com/)
 
 ---
 
